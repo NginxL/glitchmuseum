@@ -14,7 +14,7 @@ The workflow's verification job runs the desktop and mobile Playwright suite aga
 
 ## Verify release checksums
 
-Each GitHub release includes a `SHA256SUMS.txt` manifest. Download both that file and the named asset before installing or unpacking the asset. For example, to verify `glitchmuseum-0.3.0.tar.gz` from v0.3.0 on Linux:
+GlitchMuseum v0.3.0 includes a `SHA256SUMS.txt` manifest. Download both that file and the named asset before installing or unpacking the asset. For example, to verify `glitchmuseum-0.3.0.tar.gz` from v0.3.0 on Linux:
 
 ```sh
 curl -fLO https://github.com/fulminegit/glitchmuseum/releases/download/v0.3.0/SHA256SUMS.txt
